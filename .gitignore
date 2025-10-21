@@ -1,0 +1,10 @@
+# Executables
+xor-stream-cipher
+test
+
+# Output files
+output.txt
+test_output.txt
+
+# Build directories
+build/
